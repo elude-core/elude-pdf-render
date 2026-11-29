@@ -15,8 +15,9 @@ const Env = z.object({
     .string()
     .default(
       [
-        // 7 pro-* + wynstor (store mère) x {www (prod servi), dev, preprod}
+        // 7 pro-* + wynstor (store mère) + poubl x {www (prod servi), dev, preprod}
         "www.wynstor.com", "dev.wynstor.com", "preprod.wynstor.com",
+        "www.poubl.com", "dev.poubl.com", "preprod.poubl.com",
         "www.pro-cisailles.com", "dev.pro-cisailles.com", "preprod.pro-cisailles.com",
         "www.pro-massicots.com", "dev.pro-massicots.com", "preprod.pro-massicots.com",
         "www.pro-rogneuses.com", "dev.pro-rogneuses.com", "preprod.pro-rogneuses.com",
