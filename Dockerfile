@@ -20,7 +20,7 @@ RUN npm run build && npm run typecheck
 # ~600 Mo mais évite d'installer manuellement libs Chromium dans une alpine.
 # 🪤 Le tag DOIT être la version exacte de `playwright` (package.json, épinglée
 # sans ^) : sinon Chromium est introuvable et TOUS les rendus échouent.
-FROM mcr.microsoft.com/playwright:v1.63.0-jammy AS runtime
+FROM mcr.microsoft.com/playwright:v1.65.1-jammy AS runtime
 
 WORKDIR /app
 
