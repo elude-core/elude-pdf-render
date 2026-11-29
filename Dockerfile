@@ -18,7 +18,9 @@ RUN npm run build && npm run typecheck
 # ─── Stage 2 : runtime ──────────────────────────────────────────────────────
 # Base : image officielle Playwright (Chromium pré-installé + libs système).
 # ~600 Mo mais évite d'installer manuellement libs Chromium dans une alpine.
-FROM mcr.microsoft.com/playwright:v1.60.0-jammy AS runtime
+# 🪤 Le tag DOIT être la version exacte de `playwright` (package.json, épinglée
+# sans ^) : sinon Chromium est introuvable et TOUS les rendus échouent.
+FROM mcr.microsoft.com/playwright:v1.63.0-jammy AS runtime
 
 WORKDIR /app
 
